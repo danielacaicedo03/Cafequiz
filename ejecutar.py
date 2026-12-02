@@ -10,3 +10,4 @@ if __name__ == "__main__":
     analizador.add_argument("--puerto", type=int, default=5000)
     args = analizador.parse_args()
     crear_app(ruta_datos=args.datos).run(host="127.0.0.1", port=args.puerto, debug=False)
+
