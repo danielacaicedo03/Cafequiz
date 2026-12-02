@@ -6,7 +6,7 @@ historial guardado en disco y clasificación con las cinco mejores partidas.
 - **Lenguaje:** Python 3.9 o superior
 - **Interfaz:** aplicación web local con Flask (se abre en el navegador del computador)
 - **Datos:** archivo JSON local
-- **Repositorio:** `[PEGAR AQUÍ EL ENLACE DE GITHUB]`
+- **Repositorio:** https://github.com/danielacaicedo03/Cafequiz.git
 
 ## Integrantes y aportes
 
