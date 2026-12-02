@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block titulo %}Pregunta {{ numero }} de {{ partida.total }}{% endblock %}
+{% block contenido %}
+<p class="avance" id="avance">Pregunta {{ numero }} de {{ partida.total }} · Jugador: {{ partida.alias }}</p>
+<progress max="{{ partida.total }}" value="{{ numero - 1 }}" aria-labelledby="avance"></progress>
+
+<form method="post" action="{{ url_for('responder') }}" class="tarjeta">
+  <input type="hidden" name="indice" value="{{ partida.indice }}">
+  <fieldset {% if respondida %}disabled{% endif %}>
+    <legend>{{ pregunta.enunciado }}</legend>
+    {% for opcion in pregunta.opciones %}
+    <div class="opcion">
+      <input type="radio" id="op{{ loop.index0 }}" name="opcion" value="{{ loop.index0 }}"
+             {% if elegida == loop.index0 %}checked{% endif %}
+             {% if not respondida and loop.first %}autofocus{% endif %}>
+      <label for="op{{ loop.index0 }}"><span class="tecla">{{ loop.index }}</span> {{ opcion }}</label>
+    </div>
+    {% endfor %}
+  </fieldset>
+  {% if not respondida %}
+  <p class="ayuda">Puedes elegir con las teclas 1 a 4 o con las flechas, y confirmar con Enter.</p>
+  <button type="submit" class="primario">Confirmar respuesta</button>
+  {% endif %}
+</form>
+
+{% if respondida %}
+  {% if acerto %}
+  <p class="aviso ok" role="status"><strong>✔ ¡Correcto!</strong> +10 puntos.</p>
+  {% else %}
+  <p class="aviso error" role="status"><strong>✘ Incorrecto.</strong>
+    La respuesta correcta era: {{ pregunta.opciones[pregunta.correcta] }}.</p>
+  {% endif %}
+  <form method="post" action="{{ url_for('siguiente') }}">
+    <input type="hidden" name="indice" value="{{ partida.indice }}">
+    <button type="submit" class="primario" autofocus>
+      {% if es_ultima %}Ver resultado{% else %}Siguiente pregunta{% endif %}
+    </button>
+  </form>
+{% endif %}
+
+{% if not respondida %}
+<script>
+  document.addEventListener("keydown", function (e) {
+    if (e.ctrlKey || e.altKey || e.metaKey) return;
+    var n = parseInt(e.key, 10);
+    if (n >= 1 && n <= 4) {
+      var r = document.getElementById("op" + (n - 1));
+      if (r) { r.checked = true; r.focus(); }
+    }
+  });
+</script>
+{% endif %}
+{% endblock %}

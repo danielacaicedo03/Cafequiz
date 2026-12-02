@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block titulo %}Resultado{% endblock %}
+{% block contenido %}
+<h1>Resultado de {{ partida.alias }}</h1>
+<div class="tarjeta resumen">
+  <p class="puntaje">{{ partida.puntaje }} <span>de {{ maximo }} puntos</span></p>
+  <ul>
+    <li>Aciertos: <strong>{{ partida.aciertos }}</strong></li>
+    <li>Errores: <strong>{{ partida.errores }}</strong></li>
+  </ul>
+</div>
+
+{% if error_guardado %}
+  <p class="aviso error" role="alert"><strong>La partida NO se guardó.</strong> {{ error_guardado }}</p>
+  <form method="post" action="{{ url_for('reintentar_guardado') }}">
+    <button type="submit">Reintentar guardado</button>
+  </form>
+{% elif partida.guardada %}
+  <p class="aviso ok" role="status">Tu partida quedó guardada (partida n.º {{ partida.numero_guardado }}).</p>
+{% endif %}
+
+<div class="acciones">
+  <form method="post" action="{{ url_for('nueva') }}">
+    <button type="submit" class="primario" autofocus>Jugar de nuevo</button>
+  </form>
+  <a class="enlace-boton" href="{{ url_for('clasificacion') }}">Ver clasificación</a>
+</div>
+{% endblock %}

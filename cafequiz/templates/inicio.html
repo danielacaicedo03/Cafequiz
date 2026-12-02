@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block titulo %}Inicio{% endblock %}
+{% block contenido %}
+<h1>CafeQuiz</h1>
+<p class="lead">Pon a prueba lo que sabes de la cultura cafetera: {{ total }} preguntas, cuatro opciones cada una y 10 puntos por acierto.</p>
+
+<form method="post" action="{{ url_for('iniciar') }}" class="tarjeta">
+  <label for="alias">Tu alias</label>
+  <input id="alias" name="alias" type="text" value="{{ alias }}" autocomplete="off"
+         aria-describedby="ayuda-alias" autofocus>
+  <p id="ayuda-alias" class="ayuda">Entre {{ alias_min }} y {{ alias_max }} caracteres.</p>
+  <button type="submit" class="primario">Iniciar partida</button>
+</form>
+
+{% if en_curso %}
+<p class="ayuda">Tienes una partida en curso. <a href="{{ url_for('pregunta') }}">Continuar partida</a></p>
+{% endif %}
+<p><a class="enlace-boton" href="{{ url_for('clasificacion') }}">Ver clasificación</a></p>
+{% endblock %}

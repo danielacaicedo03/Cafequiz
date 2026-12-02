@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}CafeQuiz{% endblock %} · CafeQuiz</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="marca" href="{{ url_for('inicio') }}">☕ CafeQuiz</a>
+    <nav aria-label="Principal">
+      <a href="{{ url_for('inicio') }}">Inicio</a>
+      <a href="{{ url_for('clasificacion') }}">Clasificación</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    {% with mensajes = get_flashed_messages() %}
+      {% for m in mensajes %}
+        <p class="aviso error" role="alert">{{ m }}</p>
+      {% endfor %}
+    {% endwith %}
+    {% block contenido %}{% endblock %}
+  </main>
+</body>
+</html>

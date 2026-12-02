@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block titulo %}Clasificación{% endblock %}
+{% block contenido %}
+<h1>Las cinco mejores partidas</h1>
+{% if error %}
+  <p class="aviso error" role="alert">{{ error }}</p>
+{% elif not filas %}
+  <p class="tarjeta">Aún no hay partidas guardadas. ¡Sé el primero en jugar!</p>
+{% else %}
+  <div class="tabla-envoltorio">
+  <table>
+    <caption class="solo-lectores">Clasificación de mayor a menor puntaje</caption>
+    <thead>
+      <tr><th scope="col">Puesto</th><th scope="col">Alias</th><th scope="col">Aciertos</th>
+          <th scope="col">Puntaje</th><th scope="col">Partida</th></tr>
+    </thead>
+    <tbody>
+      {% for f in filas %}
+      <tr><td>{{ loop.index }}</td><td>{{ f.alias }}</td><td>{{ f.aciertos }}</td>
+          <td>{{ f.puntaje }}</td><td>n.º {{ f.numero }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+{% endif %}
+<p><a class="enlace-boton" href="{{ url_for('inicio') }}">Volver al inicio</a></p>
+{% endblock %}

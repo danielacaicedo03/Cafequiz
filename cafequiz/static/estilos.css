@@ -1,0 +1,66 @@
+:root {
+  --fondo: #faf6f1; --texto: #2b1d14; --tarjeta: #ffffff; --borde: #d9c8b8;
+  --cafe: #6b3f1f; --cafe-oscuro: #4a2a12; --ok: #1e6b34; --ok-fondo: #e4f4e8;
+  --error: #9b1c1c; --error-fondo: #fdeaea; --foco: #0b57d0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #1d1510; --texto: #f3e9df; --tarjeta: #2a1e16; --borde: #5a4636;
+    --cafe: #d6a574; --cafe-oscuro: #f0c9a0; --ok: #8fe0a3; --ok-fondo: #173322;
+    --error: #ffb4b4; --error-fondo: #3a1818; --foco: #8ab4ff;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", Roboto, sans-serif; font-size: 1.1rem;
+       line-height: 1.5; background: var(--fondo); color: var(--texto); }
+.cabecera { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center;
+            justify-content: space-between; padding: .75rem 1.25rem;
+            background: var(--cafe-oscuro); }
+.cabecera a { color: #fff; text-decoration: none; }
+@media (prefers-color-scheme: dark) { .cabecera a { color: #1d1510; } }
+.marca { font-weight: 700; font-size: 1.25rem; }
+nav a { margin-left: 1rem; text-decoration: underline; }
+main { max-width: 42rem; margin: 0 auto; padding: 1.25rem; }
+h1 { font-size: 1.8rem; margin-top: .5rem; }
+.lead { font-size: 1.15rem; }
+.tarjeta { background: var(--tarjeta); border: 1px solid var(--borde);
+           border-radius: .6rem; padding: 1rem 1.25rem; margin: 1rem 0; }
+label { display: block; font-weight: 600; margin-bottom: .35rem; }
+input[type=text] { width: 100%; padding: .6rem; font-size: 1.1rem; border: 2px solid var(--borde);
+                   border-radius: .4rem; background: var(--fondo); color: var(--texto); }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { font-size: 1.25rem; font-weight: 700; margin-bottom: .75rem; padding: 0; }
+.opcion { margin: .5rem 0; position: relative; }
+.opcion input { position: absolute; opacity: 0; }
+.opcion label { margin: 0; padding: .7rem .9rem; border: 2px solid var(--borde); border-radius: .5rem;
+                cursor: pointer; font-weight: 500; }
+.opcion input:checked + label { border-color: var(--cafe); background: var(--fondo); font-weight: 700; }
+.opcion input:focus-visible + label { outline: 3px solid var(--foco); outline-offset: 2px; }
+fieldset:disabled .opcion label { cursor: default; opacity: .85; }
+.tecla { display: inline-block; min-width: 1.6rem; text-align: center; margin-right: .4rem;
+         border: 1px solid var(--borde); border-radius: .3rem; font-size: .9rem; }
+button, .enlace-boton { display: inline-block; font: inherit; font-weight: 600; padding: .65rem 1.2rem;
+         border: 2px solid var(--cafe); background: var(--tarjeta); color: var(--cafe-oscuro);
+         border-radius: .5rem; cursor: pointer; text-decoration: none; }
+button.primario { background: var(--cafe); color: #fff; }
+@media (prefers-color-scheme: dark) { button.primario { color: #1d1510; } }
+button:focus-visible, a:focus-visible, input:focus-visible, .salto:focus {
+  outline: 3px solid var(--foco); outline-offset: 2px; }
+.ayuda { font-size: .95rem; opacity: .85; margin: .4rem 0 .8rem; }
+.aviso { padding: .75rem 1rem; border-radius: .5rem; border: 2px solid; margin: 1rem 0; }
+.aviso.ok { color: var(--ok); background: var(--ok-fondo); border-color: var(--ok); }
+.aviso.error { color: var(--error); background: var(--error-fondo); border-color: var(--error); }
+progress { width: 100%; height: 1rem; }
+.avance { margin-bottom: .3rem; font-weight: 600; }
+.resumen .puntaje { font-size: 3rem; font-weight: 800; margin: 0; color: var(--cafe-oscuro); }
+.resumen .puntaje span { font-size: 1.1rem; font-weight: 500; }
+.acciones { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1rem; }
+.tabla-envoltorio { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--tarjeta); }
+th, td { padding: .6rem .8rem; border-bottom: 1px solid var(--borde); text-align: left; }
+th { background: var(--cafe); color: #fff; }
+@media (prefers-color-scheme: dark) { th { color: #1d1510; } }
+.salto { position: absolute; left: -999px; background: #fff; color: #000; padding: .5rem; }
+.salto:focus { left: .5rem; top: .5rem; z-index: 10; }
+.solo-lectores { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 480px) { main { padding: .9rem; } h1 { font-size: 1.5rem; } }
