@@ -1,4 +1,4 @@
-# CafeQuiz ☕ — Reto Quiz Proyecto final de Lenguajes de Programación
+# CafeQuiz — Reto Quiz Proyecto final de Lenguajes de Programación
 
 Trivia de **cultura cafetera**: diez preguntas, cuatro opciones cada una, 10 puntos por acierto,
 historial guardado en disco y clasificación con las cinco mejores partidas.
