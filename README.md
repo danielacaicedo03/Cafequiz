@@ -12,7 +12,7 @@ historial guardado en disco y clasificación con las cinco mejores partidas.
 
 | Integrante | Aporte principal |
 | --- | --- |
-| `[Nombre 1]` | `[por ejemplo: modelos Pregunta y Partida, pruebas U1-U3]` |
+| `Daniela Caicedo Zúñiga` | `Control de versiones y pruebas manuales: creé y administré el repositorio en GitHub, y ejecuté las pruebas P1 a P7 en el navegador con capturas como evidencia.` |
 | `[Nombre 2]` | `[por ejemplo: persistencia JSON y clasificación]` |
 | `[Nombre 3]` | `[por ejemplo: interfaz web, estilos y prueba con compañero]` |
 
