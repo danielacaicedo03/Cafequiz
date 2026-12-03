@@ -1,3 +1,4 @@
+# Pruebas unitarias de guardado en JSON, manejo de errores y ordenamiento del Top 5
 """Pruebas de persistencia (RF5) con archivos temporales."""
 
 import json
