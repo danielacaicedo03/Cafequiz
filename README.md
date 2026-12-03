@@ -13,7 +13,7 @@ historial guardado en disco y clasificación con las cinco mejores partidas.
 | Integrante | Aporte principal |
 | --- | --- |
 | `Daniela Caicedo Zúñiga` | `Control de versiones y pruebas manuales: creé y administré el repositorio en GitHub, y ejecuté las pruebas P1 a P7 en el navegador con capturas como evidencia.` |
-| `[Nombre 2]` | `[por ejemplo: persistencia JSON y clasificación]` |
+| `Heidy Daniela Hoyos Castro` | ``Persistencia JSON y clasificación: revisión y documentación de almacenamiento.py y tests/test_almacenamiento.py (guardado de partidas terminadas, control de duplicados/incompletas, consecutivo para empates y manejo seguro de errores).` |
 | `[Nombre 3]` | `[por ejemplo: interfaz web, estilos y prueba con compañero]` |
 
 > Si programaron juntos en una sesión, anótenlo aquí con los nombres de quienes participaron.
