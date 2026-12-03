@@ -120,7 +120,8 @@ class PruebasAlias(unittest.TestCase):
         for malo in ("a", "a" * 21, "  a  "):
             with self.assertRaises(AliasInvalido):
                 validar_alias(malo)
-
+def test_alias_con_espacios_internos_se_conserva(self):
+            self.assertEqual(validar_alias("  Ana María "), "Ana María")
 
 class PruebasClasificacion(unittest.TestCase):
     def test_P5_orden_top5_y_desempate_por_registro(self):
@@ -137,7 +138,16 @@ class PruebasClasificacion(unittest.TestCase):
     def test_un_alias_puede_tener_varias_partidas(self):
         resultados = [Resultado(1, "Luna", 7, 70), Resultado(2, "Luna", 9, 90)]
         self.assertEqual([r.numero for r in mejores(resultados)], [2, 1])
+class PruebasBancoDePreguntas(unittest.TestCase):
+    def test_hay_diez_preguntas_con_id_unico(self):
+        ids = [p.id for p in BANCO]
+        self.assertEqual(len(BANCO), 10)
+        self.assertEqual(len(set(ids)), 10)
 
+    def test_cada_pregunta_tiene_cuatro_opciones_distintas(self):
+        for p in BANCO:
+            self.assertEqual(len(set(p.opciones)), 4)
+            self.assertTrue(p.enunciado.strip())
 
 if __name__ == "__main__":
     unittest.main()
