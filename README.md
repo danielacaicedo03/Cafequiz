@@ -14,9 +14,8 @@ historial guardado en disco y clasificación con las cinco mejores partidas.
 | --- | --- |
 | `Daniela Caicedo Zúñiga` | `Control de versiones y pruebas manuales: creé y administré el repositorio en GitHub, y ejecuté las pruebas P1 a P7 en el navegador con capturas como evidencia.` |
 | `Heidy Daniela Hoyos Castro` | `Persistencia JSON y clasificación: revisión y documentación de almacenamiento.py y tests/test_almacenamiento.py (guardado de partidas terminadas, control de duplicados/incompletas, consecutivo para empates y manejo seguro de errores).` |
-| `[Nombre 3]` | `[por ejemplo: interfaz web, estilos y prueba con compañero]` |
+| `Esteban peñaranda` | ` |
 
-> Si programaron juntos en una sesión, anótenlo aquí con los nombres de quienes participaron.
 
 ## Instalación y ejecución
 
@@ -73,21 +72,63 @@ columna es para que el equipo repita la prueba a mano en el navegador antes de l
 
 | ID | Acción o entrada | Resultado esperado | Obtenido | Repetida a mano |
 | --- | --- | --- | --- | --- |
-| P1 | Iniciar con alias vacío o solo espacios | No inicia; pide un alias válido | Coincide | ☐ |
-| P2 | Avanzar sin seleccionar; responder bien y pulsar Confirmar varias veces | No avanza sin selección; suma solo 10 puntos | Coincide | ☐ |
-| P3 | Terminar con 7 correctas y 3 incorrectas | 7 aciertos, 3 errores, 70 puntos; un registro | Coincide | ☐ |
-| P4 | Jugar de nuevo y fallar todo | Empieza de cero, 0 puntos; la anterior se conserva | Coincide | ☐ |
-| P5 | Partidas de 50, 90, 90, 20, 80 y 100; reiniciar | Aparecen 100, 90, 90, 80, 50; en el empate va primero la registrada antes | Coincide | ☐ |
-| P6 | Copia del proyecto sin historial | Abre sin error y guarda la primera partida | Coincide | ☐ |
-| P7 | Provocar fallo de lectura o guardado | Mensaje comprensible; no anuncia éxito ni sobrescribe | Coincide | ☐ |
+| P1 | Iniciar con alias vacío o solo espacios | No inicia; pide un alias válido | Coincide |  ✓  |
+| P2 | Avanzar sin seleccionar; responder bien y pulsar Confirmar varias veces | No avanza sin selección; suma solo 10 puntos | Coincide |  ✓ |
+| P3 | Terminar con 7 correctas y 3 incorrectas | 7 aciertos, 3 errores, 70 puntos; un registro | Coincide |  ✓ |
+| P4 | Jugar de nuevo y fallar todo | Empieza de cero, 0 puntos; la anterior se conserva | Coincide |  ✓ |
+| P5 | Partidas de 50, 90, 90, 20, 80 y 100; reiniciar | Aparecen 100, 90, 90, 80, 50; en el empate va primero la registrada antes | Coincide |  ✓ |
+| P6 | Copia del proyecto sin historial | Abre sin error y guarda la primera partida | Coincide |  ✓ |
+| P7 | Provocar fallo de lectura o guardado | Mensaje comprensible; no anuncia éxito ni sobrescribe | Coincide |  ✓ |
 
 Para repetir **P5, P6 y P7** a mano: `python ejecutar.py --datos prueba.json` (archivo nuevo = historial
 vacío); para P7, escribir texto cualquiera dentro de `prueba.json` y jugar una partida.
 
-### Prueba con un compañero
+### Prueba con un compañero 
 
-- **Dificultad observada:** `[completar: qué le costó entender a la persona que jugó sin instrucciones]`
-- **Mejora realizada:** `[completar: qué cambiaron en consecuencia]`
+### Evidencias de pruebas manuales (P1 a P7)
+
+<img width="1919" height="1011" alt="image" src="https://github.com/user-attachments/assets/db8dd580-0f5c-4529-a43b-b7c06b1c98fd" />
+
+<img width="1412" height="1033" alt="image" src="https://github.com/user-attachments/assets/769a2f2d-6dcd-4873-8dba-d1a86d6fd6c5" />
+
+Prueba P4 (Jugar de nuevo y fallar todo → 0 puntos 
+
+<img width="1421" height="1005" alt="image" src="https://github.com/user-attachments/assets/b5875dac-e273-44ce-b090-49e44a9e9947" />
+
+<img width="1373" height="681" alt="image" src="https://github.com/user-attachments/assets/3e75f5db-d4ce-450f-b2d3-8ca582374442" />
+
+
+**Partida completa (10 preguntas respondidas) y validaciones:**
+
+
+<img width="746" height="604" alt="image" src="https://github.com/user-attachments/assets/817d0814-eb58-4afc-ba91-2d693af868f2" /> 
+
+<img width="728" height="590" alt="image" src="https://github.com/user-attachments/assets/65209413-4607-4dfc-bccc-ad3a40580def" />
+
+<img width="699" height="596" alt="image" src="https://github.com/user-attachments/assets/f89cf57d-8f55-42e6-860b-06f14be4afde" /> 
+
+<img width="717" height="623" alt="image" src="https://github.com/user-attachments/assets/3d22f8ce-56c4-424c-87dd-204c396c97a5" />
+
+ <img width="728" height="610" alt="image" src="https://github.com/user-attachments/assets/0902abf0-d032-4154-a501-a32480432f1b" />
+
+<img width="751" height="630" alt="image" src="https://github.com/user-attachments/assets/3b643c38-8a75-465c-9fd5-ac76086abfb7" />
+
+
+<img width="696" height="581" alt="image" src="https://github.com/user-attachments/assets/33afb8cf-461c-492a-a425-b13e26ddd9a3" />
+
+<img width="660" height="586" alt="image" src="https://github.com/user-attachments/assets/ab114fcf-51ed-4024-ba25-3c070d6a935b" />
+
+<img width="676" height="576" alt="image" src="https://github.com/user-attachments/assets/40ddda92-44c3-4274-92a9-2c9228d0f9b7" />
+
+<img width="675" height="453" alt="image" src="https://github.com/user-attachments/assets/5fd6dfc0-1519-444b-9d43-76916ba61097" /> 
+
+<img width="770" height="438" alt="image" src="https://github.com/user-attachments/assets/ad5ca4ac-36fb-4d8a-8f27-f680eec26759" />
+
+<img width="741" height="306" alt="image" src="https://github.com/user-attachments/assets/1668b850-7b2c-4532-ad0e-f82d12948ed7" />
+
+- **Dificultad observada:** Al iniciar sin leer instrucciones, el jugador intentó ingresar un alias con espacios y no supo de inmediato por qué no dejaba avanzar, ni por qué ante un empate en puntaje aparecía primero otra partida.
+- **Mejora realizada:** Se verificó que los alias con espacios internos válidos se conserven limpiando solo los bordes, que el mensaje de error explique claramente el formato permitido y que la tabla de clasificación muestre el consecutivo (`n.º`) para hacer visible el criterio de desempate por orden de registro.
+  
 - **Teclado:** se puede jugar sin ratón: `Tab` entre controles, teclas `1` a `4` o flechas para elegir,
   `Enter` para confirmar. Hay un enlace "Saltar al contenido" y el foco siempre es visible.
 - **Ventana estrecha:** el diseño se adapta (la tabla de clasificación se desplaza si no cabe).
