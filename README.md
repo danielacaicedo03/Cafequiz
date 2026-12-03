@@ -1,4 +1,4 @@
-# CafeQuiz ☕ — Reto Quiz (Proyecto final de Lenguajes de Programación)
+# CafeQuiz — Reto Quiz Proyecto final de Lenguajes de Programación
 
 Trivia de **cultura cafetera**: diez preguntas, cuatro opciones cada una, 10 puntos por acierto,
 historial guardado en disco y clasificación con las cinco mejores partidas.
@@ -6,14 +6,14 @@ historial guardado en disco y clasificación con las cinco mejores partidas.
 - **Lenguaje:** Python 3.9 o superior
 - **Interfaz:** aplicación web local con Flask (se abre en el navegador del computador)
 - **Datos:** archivo JSON local
-- **Repositorio:** `[PEGAR AQUÍ EL ENLACE DE GITHUB]`
+- **Repositorio:** https://github.com/danielacaicedo03/Cafequiz.git
 
 ## Integrantes y aportes
 
 | Integrante | Aporte principal |
 | --- | --- |
-| `[Nombre 1]` | `[por ejemplo: modelos Pregunta y Partida, pruebas U1-U3]` |
-| `[Nombre 2]` | `[por ejemplo: persistencia JSON y clasificación]` |
+| `Daniela Caicedo Zúñiga` | `Control de versiones y pruebas manuales: creé y administré el repositorio en GitHub, y ejecuté las pruebas P1 a P7 en el navegador con capturas como evidencia.` |
+| `Heidy Daniela Hoyos Castro` | ``Persistencia JSON y clasificación: revisión y documentación de almacenamiento.py y tests/test_almacenamiento.py (guardado de partidas terminadas, control de duplicados/incompletas, consecutivo para empates y manejo seguro de errores).` |
 | `[Nombre 3]` | `[por ejemplo: interfaz web, estilos y prueba con compañero]` |
 
 > Si programaron juntos en una sesión, anótenlo aquí con los nombres de quienes participaron.

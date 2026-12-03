@@ -51,7 +51,7 @@ class Almacen:
             raise ValueError("Una partida incompleta no se registra.")
         if partida.guardada:
             raise ValueError("Esta partida ya fue guardada.")
-
+        # Calcula el siguiente consecutivo a partir del historial existente para resolver empates
         resultados = self.cargar()  # si falla, no se escribe nada
         numero = max((r.numero for r in resultados), default=0) + 1
         nuevo = Resultado(numero, partida.alias, partida.aciertos, partida.puntaje)
