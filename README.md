@@ -14,7 +14,7 @@ historial guardado en disco y clasificación con las cinco mejores partidas.
 | --- | --- |
 | `Daniela Caicedo Zúñiga` | `Control de versiones y pruebas manuales: creé y administré el repositorio en GitHub, y ejecuté las pruebas P1 a P7 en el navegador con capturas como evidencia.` |
 | `Heidy Daniela Hoyos Castro` | `Persistencia JSON y clasificación: revisión y documentación de almacenamiento.py y tests/test_almacenamiento.py (guardado de partidas terminadas, control de duplicados/incompletas, consecutivo para empates y manejo seguro de errores).` |
-| `Esteban peñaranda` | ` |
+| `Esteban peñaranda` | `Revisar web.py, las plantillas y el CSS, probar el uso con teclado y con ventana estrecha, y completar la sección "Prueba con un compañero".` |
 
 
 ## Instalación y ejecución
